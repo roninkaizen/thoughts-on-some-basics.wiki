@@ -1,3 +1,3 @@
-[go](https://github.com/roninkaizen/thoughts-on-some-basics/wiki/2nd)Welcome to the thoughts-on-some-basics wiki!
+Welcome to the thoughts-on-some-basics wiki!
 
-Here we go
+Here we [go](https://github.com/roninkaizen/thoughts-on-some-basics/wiki/2nd)
