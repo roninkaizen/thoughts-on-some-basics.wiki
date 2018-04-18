@@ -1,1 +1,1 @@
-new page
+new page here [3rd](https://github.com/roninkaizen/thoughts-on-some-basics/wiki/3rd)
